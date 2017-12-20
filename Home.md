@@ -1,3 +1,4 @@
+```
 void cAtmosphereModel::RunTimeSlice ( int Ma ){
     //initialise something
 
@@ -18,7 +19,7 @@ void cAtmosphereModel::RunTimeSlice ( int Ma ){
             //do something
             oldnew.restoreOldNew_3D(1., u, v, w, t, p_dyn, c, cloud, ice, co2, un, vn, wn, tn, p_dynn, cn, cloudn, icen, co2n);
         }
-    }	
+    }
 }
-
+```
 
