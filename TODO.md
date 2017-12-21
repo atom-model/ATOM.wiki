@@ -1,0 +1,1 @@
+The "h"(topography) variable should be redefined as an array of integer.
